@@ -9,7 +9,7 @@ from src.main.api.models.create_user_request import CreateUserRequest
 
 @pytest.mark.api
 class TestAccountDeposit:
-    def test_account_deposit(self, api_manager: ApiManager, db_session: Session, create_user_request: CreateUserRequest, create_account_response: CreateAccountResponse):
+    def test_account_deposit(self, api_manager: ApiManager, db_session: Session, create_account_response: CreateAccountResponse, create_user_request: CreateUserRequest):
         account_id = create_account_response.id
 
         account_deposit_request = AccountDepositRequest(accountId=account_id, amount=1000.5)
