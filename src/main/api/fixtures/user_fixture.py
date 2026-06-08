@@ -1,5 +1,7 @@
 import pytest
 from src.main.api.models.create_user_request import CreateUserRequest
+from src.main.api.models.credit_request import CreditRequest
+
 
 @pytest.fixture
 def create_user_request(api_manager):
